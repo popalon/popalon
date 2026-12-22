@@ -1,0 +1,40 @@
+name: Refresh public calendar
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 5 * * *'
+permissions: {}
+concurrency:
+  group: public-calendar
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.repository == 'popalon/popalon' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+          sparse-checkout: .github
+      - name: Read public levels anonymously
+        run: python .github/activity.py
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          ref: activity
+          path: generated
+          persist-credentials: false
+      - name: Publish only changed SVGs
+        working-directory: generated
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          cp ../activity-light.svg ../activity-dark.svg .
+          git add -- activity-light.svg activity-dark.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh public calendar'
+          gh auth setup-git --hostname github.com
+          git push origin HEAD:refs/heads/activity
