@@ -1,56 +1,18 @@
-# Application Support Engineer | Systems & Data Analytics
+## popalon
 
-[Русская версия](README.ru.md)
+**Application Support Engineer | Systems & Data Analytics**
 
-## Professional Summary
+**Русский** · [English](README.en.md)
 
-IT and digital product support experience since 2022. My professional focus connects application support, information systems operations, system analysis, and data analytics: understanding how a service works, investigating issues, and explaining findings through clear technical documentation.
+Разбираю сбои приложений по логам, ответам API и данным в PostgreSQL.<br>
+В учебных проектах проверяю гипотезы на синтетических данных.
 
-This profile separates professional background from personal engineering projects. The featured projects below use synthetic data.
+<p>
+<img src="assets/icons/Python.svg" width="36" height="36" alt="Python" title="Python"> <img src="assets/icons/PostgreSQL.svg" width="36" height="36" alt="PostgreSQL" title="PostgreSQL"> <img src="assets/icons/FastAPI.svg" width="36" height="36" alt="FastAPI" title="FastAPI"> <img src="assets/icons/Linux.svg" width="36" height="36" alt="Linux" title="Linux"> <img src="assets/icons/Bash.svg" width="36" height="36" alt="Bash" title="Bash"> <img src="assets/icons/Git.svg" width="36" height="36" alt="Git" title="Git"> <img src="assets/icons/Docker.svg" width="36" height="36" alt="Docker" title="Docker"> <br>
+<img src="assets/icons/Redis.svg" width="36" height="36" alt="Redis" title="Redis"> <img src="assets/icons/Nginx.svg" width="36" height="36" alt="Nginx" title="Nginx"> <img src="assets/icons/Elasticsearch.svg" width="36" height="36" alt="Elasticsearch" title="Elasticsearch"> <img src="assets/icons/Kibana.svg" width="36" height="36" alt="Kibana" title="Kibana"> <img src="assets/icons/Prometheus.svg" width="36" height="36" alt="Prometheus" title="Prometheus"> <img src="assets/icons/Grafana.svg" width="36" height="36" alt="Grafana" title="Grafana">
+</p>
 
-## Core Competencies
-
-- **Application Support Engineering:** SQL investigation, REST API and HTTP troubleshooting, log analysis, and technical documentation.
-- **IT Operations and Information Systems:** Linux and Bash, service diagnostics, Docker, and operational workflows.
-- **System Analysis:** business requirements, data models, API contracts, and integration analysis.
-- **Data Analytics:** Python, SQL, data quality, exploratory analysis, statistical testing, and communicating analytical results.
-
-## Technology Stack
-
-| Area | Technologies and tools |
-| --- | --- |
-| Data and SQL | PostgreSQL, DuckDB, SQL, pandas, NumPy |
-| Engineering | Python, Linux, Bash, Git, Docker, GitHub Actions |
-| APIs and diagnostics | REST API, HTTP/HTTPS, JSON, Postman, Elasticsearch, Kibana |
-| Analytics and presentation | SciPy, statsmodels, Streamlit, Metabase |
-| Collaboration and documentation | Jira, Confluence, technical documentation |
-
-English: B2.
-
-## Featured Projects
-
-### [DeliveryPulse](https://github.com/popalon/delivery-pulse)
-
-A synthetic logistics analytics project connecting data generation, independent quality checks, DuckDB, five SQL marts, exploratory analysis, and hypothesis testing. An optional PostgreSQL and Metabase layer supports BI exploration.
-
-**Focus:** delivery performance, profitability, fleet reliability, SQL data modelling, and reproducible analysis.
-
-**Stack:** Python, SQL, DuckDB, pandas, NumPy, SciPy, statsmodels, PostgreSQL, Metabase.
-
-### [A/B Test Lab](https://github.com/popalon/ab-test-lab)
-
-A local experiment analysis toolkit with data validation, conversion and continuous metric analysis, SRM checks, confidence intervals, prospective power for a specified MDE, and seeded bootstrap. A DuckDB registry retains results and provenance; Streamlit and standalone HTML support review.
-
-**Focus:** statistical interpretation, data quality, reproducibility, and a shared analysis core for CLI and UI.
-
-**Stack:** Python, DuckDB, pandas, NumPy, SciPy, statsmodels, Pydantic, Streamlit.
-
-## Engineering Practices
-
-The featured repositories include automated tests and CI, type and lint configurations, explicit random seeds, and documented analytical assumptions. I distinguish statistical significance from practical significance and observational associations from causal evidence.
-
-Portfolio results describe synthetic examples; they are not commercial impact claims.
-
-## Professional Interests
-
-Application support and service reliability; information systems and integrations; system analysis; reproducible data analytics. DevOps is a direction for further development.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/popalon/popalon/activity/activity-dark.svg">
+  <img src="https://raw.githubusercontent.com/popalon/popalon/activity/activity-light.svg" width="294" alt="Публичная активность GitHub за 21 неделю">
+</picture>
